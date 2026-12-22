@@ -12,7 +12,10 @@ The entry point is `finance.main.FinanceApplication`.
 
 Read `docs/project-report.pdf` for the project documentation. The LaTeX source, images and fonts are included in `docs/`.
 
+## License
+
+Original project code and documentation are licensed under the [MIT License](LICENSE).
+
 ## Third-party components
 
 Bundled dependencies retain their respective license terms.
-
